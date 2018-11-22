@@ -13,3 +13,13 @@ Here are some things I would like to see added to the [Metamath](http://metamath
 - A website that allows anyone to create Metamath proofs, either in calculation or standard format, or both.  (Uses the above Web service / database as a backend.)
 
 - A editor mode (like Idris-mode for Vim/Emacs/Atom, or like Language Server based ones) for creating and editing Metamath proofs, either in calculation or standard format, or both.  (Uses the above Web service / database as a backend.)
+
+----
+
+One idea for implementing the 'calculational proof' part, and for manipulating and verifying .mm files, is to use DrRacket as an IDE.  That could use the following features:
+
+- Create a new language for .mm files, and a new language for .mmcalc files.
+
+- Plain Racket code can be used to automate proof building.
+
+- 'Holes' in .mmcalc files, and perhaps in .mm files, can be used to find/design/write proofs interactively.  (See https://github.com/david-christiansen/todo-list and https://docs.racket-lang.org/todo-list/index.html.)
